@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Slider</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: linear-gradient(to right, #667eea, #764ba2);
+            height: 100vh;
+        }
+
+        .card {
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .form-control {
+            border-radius: 10px;
+        }
+
+        .btn-custom {
+            background: #667eea;
+            color: white;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .btn-custom:hover {
+            background: #5a67d8;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container d-flex justify-content-center align-items-center" style="height:100vh;">
+    
+    <div class="col-md-6">
+        <div class="card p-4">
+            
+            <h3 class="text-center mb-4">Add Slider</h3>
+
+            <form action="/saveform" method="POST" enctype="multipart/form-data">
+                
+                <!-- Title -->
+                <div class="mb-3">
+                    <label class="form-label">Slider Title</label>
+                    <input type="text" name="sliderTitle" id="sTitle" class="form-control" placeholder="Enter slider title" required>
+                </div>
+
+                <!-- Caption -->
+                <div class="mb-3">
+                    <label class="form-label">Slider Caption</label>
+                    <input type="text" name="sliderCaption" id="sCaption" class="form-control" placeholder="Enter slider caption" required>
+                </div>
+
+                <!-- Image -->
+                <div class="mb-3">
+                    <label class="form-label">Upload Image</label>
+                    <input type="file" name="sliderImage" id="sImage" class="form-control">
+                </div>
+
+                <!-- Submit -->
+                <div class="d-grid">
+                    <button type="submit" class="btn btn-custom">Add Slider</button>
+                </div>
+
+            </form>
+
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
